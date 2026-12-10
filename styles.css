@@ -349,3 +349,42 @@ a { color: var(--accent); }
 /* About subheadings */
 .subhead { font-size: 1.4rem; margin-top: 2rem; }
 
+
+/* Opportunity stats */
+.stats {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+}
+
+@media (min-width: 640px) {
+  .stats { grid-template-columns: repeat(3, 1fr); }
+}
+
+.stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid rgba(242, 196, 101, 0.35);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stats .stat-focus { border-color: var(--accent); }
+
+.stat-num {
+  font-family: "Exo 2", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.1;
+  color: var(--heading);
+}
+
+.stat-label { font-size: 0.9375rem; line-height: 1.4; }
+
+.stat-growth { color: var(--accent); font-weight: 600; }
+
+.stat-source { font-size: 0.8125rem; opacity: 0.8; margin: 0 0 1rem; }
