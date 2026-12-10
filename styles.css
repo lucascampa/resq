@@ -232,3 +232,41 @@ h2 { font-size: 1.75rem; margin-bottom: 1.25rem; }
 }
 
 a { color: var(--accent); }
+
+/* About section */
+.about,
+.team { max-width: 760px; margin: 0 auto; }
+
+.about { padding-bottom: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgba(242, 196, 101, 0.35); }
+
+.about h2,
+.team h2 { text-align: center; }
+
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 1px dashed var(--accent);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.img-placeholder.wide { aspect-ratio: 16 / 9; margin-bottom: 1.5rem; }
+
+.steps {
+  list-style: none;
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+@media (min-width: 640px) {
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+
+.step h3 { font-size: 1.2rem; }
+.step p { margin: 0; }
