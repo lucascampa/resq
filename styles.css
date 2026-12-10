@@ -360,7 +360,8 @@ a { color: var(--accent); }
 }
 
 @media (min-width: 640px) {
-  .stats { grid-template-columns: repeat(3, 1fr); }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stats .stat-focus { grid-column: 1 / -1; }
 }
 
 .stats li {
@@ -385,6 +386,21 @@ a { color: var(--accent); }
 
 .stat-label { font-size: 0.9375rem; line-height: 1.4; }
 
-.stat-growth { color: var(--accent); font-weight: 600; }
+.stat-growth { color: var(--accent); font-weight: 600; font-size: 0.9375rem; }
+
+.stat-rate {
+  font-family: "Exo 2", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.1;
+  margin-right: 0.15rem;
+}
+
+.stats .stat-focus { padding: 1.5rem 1rem; }
+.stat-focus .stat-num { font-size: 2.5rem; }
+.stat-focus .stat-rate { font-size: 2.5rem; }
+.stat-arrow { color: var(--body); font-weight: 600; margin: 0 0.25rem; }
+.stat-future { color: var(--accent); }
+.stat-years { font-size: 0.875rem; opacity: 0.85; }
 
 .stat-source { font-size: 0.8125rem; opacity: 0.8; margin: 0 0 1rem; }
