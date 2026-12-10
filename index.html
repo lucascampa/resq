@@ -23,8 +23,15 @@
   </header>
 
   <main>
+    <input class="tab-input" type="radio" name="view" id="tab-about">
+    <input class="tab-input" type="radio" name="view" id="tab-team" checked>
+    <div class="tab-bar">
+      <label for="tab-about">About ResQ</label>
+      <label for="tab-team">Meet the Team</label>
+    </div>
+
     <section class="about" aria-labelledby="about-title">
-      <h2 id="about-title">About ResQ</h2>
+      <h2 class="visually-hidden" id="about-title">About ResQ</h2>
       <div class="img-placeholder wide" role="img" aria-label="Image placeholder"><span class="todo">[Image: the full ResQ system at a collapsed-building site]</span></div>
       <p class="hook"><strong>ResQ Intelligence builds disaster-site rescue robotics.</strong></p>
       <p>Our system goes where rescuers can't, and keeps everyone on the site connected while it does.</p>
@@ -54,7 +61,7 @@
     </section>
 
     <section class="team" aria-labelledby="team-title">
-      <h2 id="team-title">Meet the Team</h2>
+      <h2 class="visually-hidden" id="team-title">Meet the Team</h2>
       <div class="cards">
         <article class="card" id="julie">
           <img class="photo" src="images/julie.jpg" alt="Julie Pavlova" width="160" height="160">
