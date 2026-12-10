@@ -409,3 +409,5 @@ a { color: var(--accent); }
 .stat-years { font-size: 0.875rem; opacity: 0.85; }
 
 .stat-source { font-size: 0.8125rem; opacity: 0.8; margin: 0 0 1rem; }
+
+.fine-print { font-size: 0.875rem; line-height: 1.5; margin-top: 2rem; }
