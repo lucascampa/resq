@@ -23,14 +23,12 @@
   </header>
 
   <main>
-    <input class="tab-input" type="radio" name="view" id="tab-about" checked>
-    <input class="tab-input" type="radio" name="view" id="tab-team">
-    <div class="tab-bar">
-      <label for="tab-about">About ResQ</label>
-      <label for="tab-team">Meet the Team</label>
-    </div>
+    <nav class="tab-bar" aria-label="Sections">
+      <a class="tab-about" href="#about">About ResQ</a>
+      <a class="tab-team" href="#team">Meet the Team</a>
+    </nav>
 
-    <section class="about" aria-labelledby="about-title">
+    <section class="about" id="about" aria-labelledby="about-title">
       <h2 class="visually-hidden" id="about-title">About ResQ</h2>
       <img class="about-img wide" src="images/about-system.jpg" alt="A tracked ResQ ground robot crossing a collapsed building's rubble at dusk, with smaller robots entering gaps in the debris, glowing relay modules along its path and rescue workers watching from the edge of the site" width="1344" height="756">
       <p class="hook"><strong>ResQ Intelligence builds disaster-site rescue robotics.</strong></p>
@@ -74,7 +72,7 @@
       <p>ResQ's solution is protected by its exclusive license to <a href="https://patents.google.com/patent/US12081911B2/en">U.S. Patent 12,081,911 B2</a>.</p>
     </section>
 
-    <section class="team" aria-labelledby="team-title">
+    <section class="team" id="team" aria-labelledby="team-title">
       <h2 class="visually-hidden" id="team-title">Meet the Team</h2>
       <div class="cards">
         <article class="card" id="julie">

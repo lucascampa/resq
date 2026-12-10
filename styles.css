@@ -276,22 +276,22 @@ a { color: var(--accent); }
 }
 .step p { margin: 0; }
 
-/* About / Team tabs (CSS only: two radio inputs and their labels) */
-.tab-input {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
-
+/* About / Team tabs: in-page links (#about, #team), sticky at the top.
+   Without :has() support, both sections simply show one after the other. */
 .tab-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
   justify-content: center;
   gap: 0.5rem;
   max-width: 760px;
-  margin: 0 auto 2rem;
+  margin: 0 auto 1.5rem;
+  padding: 0.75rem 0;
+  background: var(--bg);
 }
 
-.tab-bar label {
+.tab-bar a {
   flex: 1 1 0;
   max-width: 220px;
   display: flex;
@@ -306,23 +306,28 @@ a { color: var(--accent); }
   font-weight: 600;
   font-size: 1.1rem;
   text-align: center;
-  cursor: pointer;
+  text-decoration: none;
 }
 
-#tab-about:checked ~ .tab-bar label[for="tab-about"],
-#tab-team:checked ~ .tab-bar label[for="tab-team"] {
-  background: var(--accent);
-  color: var(--bg);
-}
-
-#tab-about:focus-visible ~ .tab-bar label[for="tab-about"],
-#tab-team:focus-visible ~ .tab-bar label[for="tab-team"] {
+.tab-bar a:focus-visible {
   outline: 2px solid var(--heading);
   outline-offset: 3px;
 }
 
-#tab-team:checked ~ .about,
-#tab-about:checked ~ .team { display: none; }
+/* Keep section tops and card anchors clear of the sticky bar */
+.about, .team, .card { scroll-margin-top: 5.5rem; }
+
+@supports selector(:has(*)) {
+  /* Default: About is shown and highlighted */
+  .team { display: none; }
+  .tab-bar .tab-about { background: var(--accent); color: var(--bg); }
+
+  /* #team, or any card inside it (e.g. #lucas), switches to the team */
+  main:has(.team:target, .team :target) .team { display: block; }
+  main:has(.team:target, .team :target) .about { display: none; }
+  main:has(.team:target, .team :target) .tab-bar .tab-about { background: none; color: var(--accent); }
+  main:has(.team:target, .team :target) .tab-bar .tab-team { background: var(--accent); color: var(--bg); }
+}
 
 .visually-hidden {
   position: absolute;
