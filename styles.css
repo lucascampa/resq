@@ -346,14 +346,6 @@ a { color: var(--accent); }
 
 .about-img.wide { margin-bottom: 1.5rem; }
 
-/* About subheadings, footnotes and sources */
+/* About subheadings */
 .subhead { font-size: 1.4rem; margin-top: 2rem; }
 
-.fn-ref { text-decoration: none; font-size: 0.75rem; padding: 0 0.15rem; }
-sup { line-height: 0; }
-
-.sources { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(242, 196, 101, 0.35); }
-.sources .subhead { font-size: 1.1rem; margin-top: 0; }
-.sources ol { margin: 0; padding-left: 1.5rem; font-size: 0.875rem; line-height: 1.5; }
-.sources li { margin-bottom: 0.5rem; overflow-wrap: anywhere; }
-.fn-back { text-decoration: none; }
